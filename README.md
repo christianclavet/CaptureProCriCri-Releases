@@ -86,7 +86,7 @@ Windows may show "Windows protected your PC" (SmartScreen) because the installer
 
 ### License
 
-Free: you may use, copy and redistribute the software at no cost, including in a business and for services billed to your clients. Selling or commercializing it is prohibited. See [LICENCE.md](LICENCE.md) (French version prevails) and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+Free: you may use, copy and redistribute the software at no cost, including in a business and for services billed to your clients. Selling or commercializing it is prohibited. See [LICENSE.en.md](LICENSE.en.md) (English translation; the original French [LICENCE.md](LICENCE.md) prevails) and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 ### Contact
 
@@ -124,7 +124,7 @@ Windows puede mostrar «Windows protegió su PC» (SmartScreen), porque el insta
 
 ### Licencia
 
-Gratuito: puede usar, copiar y redistribuir el software sin costo, incluso en una empresa y para servicios facturados a sus clientes. Está prohibido venderlo o comercializarlo. Vea [LICENCE.md](LICENCE.md) (prevalece la versión francesa) y [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+Gratuito: puede usar, copiar y redistribuir el software sin costo, incluso en una empresa y para servicios facturados a sus clientes. Está prohibido venderlo o comercializarlo. Vea [LICENCE.md](LICENCE.md) (prevalece la versión francesa; traducción al inglés: [LICENSE.en.md](LICENSE.en.md)) y [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 ### Contacto
 
