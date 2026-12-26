@@ -40,6 +40,7 @@ Windows peut afficher « Windows a protégé votre ordinateur » (SmartScreen), 
 ### Fonctionnalités
 
 - **Édition non destructive** : une pile de modificateurs, vus comme des calques (rotation, redressement, recadrage, masques, niveaux et courbes, gris, bitonal…).
+- **Grands plans** : assemblage de photos au pixel près, et éclairage uniformisé photo par photo.
 - **Corbeille du lot** : chaque page retirée garde sa raison et sa place d'origine, et se restaure d'un clic.
 - **Séparation automatique** par codes-barres (12 formats), par OCR ou par feuilles séparatrices.
 - **Sorties** PDF cherchables, TIFF (dont CCITT G4), JPG, PNG, avec manifeste .csv.
@@ -78,6 +79,7 @@ Windows may show "Windows protected your PC" (SmartScreen) because the installer
 ### Features
 
 - **Non-destructive editing**: a stack of modifiers, handled like layers (rotation, deskew, crop, masks, levels and curves, grayscale, bitonal…).
+- **Large plans**: pixel-accurate stitching of photos, with lighting evened out photo by photo.
 - **Lot trash**: every removed page keeps its reason and original place, and is restored in one click.
 - **Automatic separation** by barcodes (12 formats), OCR or separator sheets.
 - **Output**: searchable PDF, TIFF (including CCITT G4), JPG, PNG, with a .csv manifest.
@@ -116,6 +118,7 @@ Windows puede mostrar «Windows protegió su PC» (SmartScreen), porque el insta
 ### Funciones
 
 - **Edición no destructiva**: una pila de modificadores, tratados como capas (rotación, enderezado, recorte, máscaras, niveles y curvas, grises, bitonal…).
+- **Planos grandes**: ensamblaje de fotos al píxel e iluminación uniformada foto por foto.
 - **Papelera del lote**: cada página retirada guarda su motivo y su lugar de origen, y se restaura con un clic.
 - **Separación automática** por códigos de barras (12 formatos), OCR u hojas separadoras.
 - **Salidas**: PDF buscables, TIFF (incluido CCITT G4), JPG, PNG, con manifiesto .csv.
